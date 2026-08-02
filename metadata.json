@@ -1,0 +1,6 @@
+{
+  "name": "IRCTC NextGen - Railway Booking UI/UX Redesign",
+  "description": "A modern, accessible, and streamlined redesign of the IRCTC Indian Railways portal with train search, live availability, PNR status, passenger booking, e-catering, and an interactive Figma UX Case Study model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
